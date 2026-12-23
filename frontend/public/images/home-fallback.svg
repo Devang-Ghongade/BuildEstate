@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title">
+  <title id="title">BuildEstate home image placeholder</title>
+  <rect width="1200" height="800" fill="#e9eee5"/>
+  <path d="M0 640 410 310l235 190 190-155 365 295v160H0z" fill="#cbd8c8"/>
+  <path d="m295 428 305-245 305 245v267H295z" fill="#f7f7f4"/>
+  <path d="m243 445 357-288 357 288-36 45-321-260-321 260z" fill="#315e4b"/>
+  <path d="M535 481h132v214H535z" fill="#d9ef8b"/>
+  <path d="M354 481h116v116H354zm276 0h116v116H630z" fill="#dfe8db"/>
+</svg>
